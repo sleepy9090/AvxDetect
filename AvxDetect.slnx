@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="AvxDetect/AvxDetect.vcxproj" Id="75d2893c-4b45-4690-975a-7c2662271ad2" />
+</Solution>
